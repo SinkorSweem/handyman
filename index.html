@@ -15,8 +15,15 @@
       content="Affordable handyman, painting, garden, cleaning, assembly and property-maintenance services throughout RCT and South Wales."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="assets/images/client-work/526302647_1487516532606823_4423307423631660560_n.jpg" />
-    <link rel="preload" href="assets/images/client-work/526302647_1487516532606823_4423307423631660560_n.jpg" as="image" />
+    <meta property="og:image" content="assets/images/hero-handyman-action.jpg" />
+    <link
+      rel="preload"
+      as="image"
+      href="assets/images/optimized/hero-handyman-action-900.webp"
+      imagesrcset="assets/images/optimized/hero-handyman-action-900.webp 900w, assets/images/optimized/hero-handyman-action-1376.webp 1376w"
+      imagesizes="100vw"
+      type="image/webp"
+    />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
@@ -114,7 +121,14 @@
 
     <main id="main">
       <section class="hero section-pad">
-        <div class="hero-bg" aria-hidden="true"></div>
+        <picture class="hero-media" aria-hidden="true">
+          <source
+            type="image/webp"
+            srcset="assets/images/optimized/hero-handyman-action-900.webp 900w, assets/images/optimized/hero-handyman-action-1376.webp 1376w"
+            sizes="100vw"
+          />
+          <img src="assets/images/hero-handyman-action.jpg" alt="" width="1376" height="768" fetchpriority="high" decoding="async" />
+        </picture>
         <div class="hero-overlay" aria-hidden="true"></div>
         <div class="container hero-grid">
           <div class="hero-content">
@@ -151,19 +165,19 @@
           </div>
           <div class="proof-photos" aria-label="Recent completed work examples">
             <figure class="photo-card">
-              <img src="assets/images/client-work/525443662_1487516045940205_7605581999458549155_n.jpg" alt="Fresh stairway painting and carpet work" loading="lazy" decoding="async" />
+              <img src="assets/images/optimized/stairway-refresh.webp" width="675" height="1200" alt="Fresh stairway painting and carpet work" loading="lazy" decoding="async" />
               <figcaption>Stairway refresh</figcaption>
             </figure>
             <figure class="photo-card">
-              <img src="assets/images/client-work/526290286_1487516775940132_8866526631574651685_n.jpg" alt="Clean interior room painting and grey carpet" loading="lazy" decoding="async" />
+              <img src="assets/images/optimized/interior-room-painting.webp" width="900" height="506" alt="Clean interior room painting and grey carpet" loading="lazy" decoding="async" />
               <figcaption>Interior painting</figcaption>
             </figure>
             <figure class="photo-card">
-              <img src="assets/images/client-work/526616694_1487515259273617_8793124054554548698_n.jpg" alt="Kitchen refresh with fitted cupboards and tiling" loading="lazy" decoding="async" />
+              <img src="assets/images/optimized/kitchen-improvements.webp" width="900" height="506" alt="Kitchen refresh with fitted cupboards and tiling" loading="lazy" decoding="async" />
               <figcaption>Kitchen improvements</figcaption>
             </figure>
             <figure class="photo-card">
-              <img src="assets/images/client-work/774719040_1803260131032460_7307570954455607669_n.jpg" alt="Completed exterior house painting project" loading="lazy" decoding="async" />
+              <img src="assets/images/optimized/exterior-house-painted.webp" width="720" height="960" alt="Completed exterior house painting project" loading="lazy" decoding="async" />
               <figcaption>Exterior painting</figcaption>
             </figure>
           </div>
@@ -282,53 +296,53 @@
 
           <div class="gallery-grid" aria-label="Recent handyman work gallery">
             <figure class="gallery-card gallery-large">
-              <img src="assets/images/client-work/774719040_1803260131032460_7307570954455607669_n.jpg" alt="Finished exterior house painting project on a South Wales home" loading="lazy" decoding="async" />
+              <img src="assets/images/optimized/exterior-house-painted.webp" width="720" height="960" alt="Finished exterior house painting project on a South Wales home" loading="lazy" decoding="async" />
               <figcaption>Exterior house painting</figcaption>
             </figure>
             <figure class="gallery-card">
-              <img src="assets/images/client-work/526290286_1487516775940132_8866526631574651685_n.jpg" alt="Freshly painted interior room with grey carpet" loading="lazy" decoding="async" />
+              <img src="assets/images/optimized/interior-room-painting.webp" width="900" height="506" alt="Freshly painted interior room with grey carpet" loading="lazy" decoding="async" />
               <figcaption>Interior room painting</figcaption>
             </figure>
             <figure class="gallery-card gallery-tall is-stairs">
-              <img src="assets/images/client-work/525443662_1487516045940205_7605581999458549155_n.jpg" alt="Stairway with white walls and fitted grey carpet" loading="lazy" decoding="async" />
+              <img src="assets/images/optimized/stairway-refresh.webp" width="675" height="1200" alt="Stairway with white walls and fitted grey carpet" loading="lazy" decoding="async" />
               <figcaption>Flooring and carpet fitting</figcaption>
             </figure>
             <figure class="gallery-card">
-              <img src="assets/images/client-work/526616694_1487515259273617_8793124054554548698_n.jpg" alt="Kitchen property improvement with cabinets and tiling" loading="lazy" decoding="async" />
+              <img src="assets/images/optimized/kitchen-improvements.webp" width="900" height="506" alt="Kitchen property improvement with cabinets and tiling" loading="lazy" decoding="async" />
               <figcaption>Kitchen improvements</figcaption>
             </figure>
             <figure class="gallery-card">
-              <img src="assets/images/client-work/526302647_1487516532606823_4423307423631660560_n.jpg" alt="Stone-front local house with refreshed exterior paintwork" loading="lazy" decoding="async" />
+              <img src="assets/images/optimized/stone-front-exterior.webp" width="900" height="506" alt="Stone-front local house with refreshed exterior paintwork" loading="lazy" decoding="async" />
               <figcaption>Stone-front exterior work</figcaption>
             </figure>
             <figure class="gallery-card gallery-wide">
-              <img src="assets/images/client-work/774069335_1803260027699137_4493619496113499525_n.jpg" alt="Rear exterior house painting and maintenance work" loading="lazy" decoding="async" />
+              <img src="assets/images/optimized/rear-exterior-maintenance.webp" width="720" height="960" alt="Rear exterior house painting and maintenance work" loading="lazy" decoding="async" />
               <figcaption>Rear exterior maintenance</figcaption>
             </figure>
             <figure class="gallery-card">
-              <img src="assets/images/client-work/776224177_1803260101032463_5899537996590082534_n.jpg" alt="Exterior painting work with ladder beside the home" loading="lazy" decoding="async" />
+              <img src="assets/images/optimized/exterior-detail-ladder.webp" width="720" height="960" alt="Exterior painting work with ladder beside the home" loading="lazy" decoding="async" />
               <figcaption>Exterior painting details</figcaption>
             </figure>
             <figure class="gallery-card">
-              <img src="assets/images/client-work/774895274_1803260151032458_1222370439700806923_n.jpg" alt="Side access exterior wall and trim painting" loading="lazy" decoding="async" />
+              <img src="assets/images/optimized/side-access-improvements.webp" width="720" height="960" alt="Side access exterior wall and trim painting" loading="lazy" decoding="async" />
               <figcaption>Side access improvements</figcaption>
             </figure>
             <figure class="gallery-card">
-              <img src="assets/images/client-work/776724199_1803260164365790_4109706876085220012_n.jpg" alt="Completed side wall exterior maintenance" loading="lazy" decoding="async" />
+              <img src="assets/images/optimized/side-wall-upkeep.webp" width="720" height="960" alt="Completed side wall exterior maintenance" loading="lazy" decoding="async" />
               <figcaption>General exterior upkeep</figcaption>
             </figure>
             <figure class="gallery-card">
-              <img src="assets/images/client-work/774371452_1803260137699126_8015528527803987127_n.jpg" alt="Front of a completed exterior painting project" loading="lazy" decoding="async" />
+              <img src="assets/images/optimized/front-exterior-finish.webp" width="720" height="960" alt="Front of a completed exterior painting project" loading="lazy" decoding="async" />
               <figcaption>Front exterior finish</figcaption>
             </figure>
             <article class="before-after-card">
               <div class="before-after-photos">
                 <figure class="before-after-photo">
-                  <img src="assets/images/client-work/774350250_1803260114365795_4698099853221057110_n.jpg" alt="Exterior painting project before final finish" loading="lazy" decoding="async" />
+                  <img src="assets/images/optimized/exterior-before.webp" width="720" height="960" alt="Exterior painting project before final finish" loading="lazy" decoding="async" />
                   <figcaption>Before</figcaption>
                 </figure>
                 <figure class="before-after-photo">
-                  <img src="assets/images/client-work/774719040_1803260131032460_7307570954455607669_n.jpg" alt="Finished exterior painting project after completion" loading="lazy" decoding="async" />
+                  <img src="assets/images/optimized/exterior-house-painted.webp" width="720" height="960" alt="Finished exterior painting project after completion" loading="lazy" decoding="async" />
                   <figcaption>After</figcaption>
                 </figure>
               </div>
@@ -385,7 +399,7 @@
           </div>
           <div class="about-panel" aria-label="Service area and customer types">
             <figure class="about-photo">
-              <img src="assets/images/client-work/525443662_1487516045940205_7605581999458549155_n.jpg" alt="Completed stairway painting and carpet fitting work" loading="lazy" decoding="async" />
+              <img src="assets/images/optimized/stairway-refresh.webp" width="675" height="1200" alt="Completed stairway painting and carpet fitting work" loading="lazy" decoding="async" />
               <figcaption>Painting, carpets and tidy finishing work.</figcaption>
             </figure>
             <h3>Who we help</h3>
